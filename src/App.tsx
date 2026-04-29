@@ -14,7 +14,7 @@ import Formulario from "./pages/Formulario"
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/Site-orcar-tintas-Vite">
 
       <div className="min-h-screen flex flex-col">
 
