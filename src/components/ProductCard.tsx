@@ -25,7 +25,7 @@ export default function ProductCard({
 
     <div
       onClick={onToggle}
-      className={`border p-6 rounded shadow cursor-pointer hover:shadow-lg transition
+      className={` p-6 rounded shadow cursor-pointer hover:shadow-lg transition
         ${selecionado ? "ring-2 ring-orange-500" : ""}
       `}
     >
